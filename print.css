@@ -1,0 +1,62 @@
+@media print {
+
+    body {
+        background: white;
+        color: black;
+        font-family: "Times New Roman", serif;
+        font-size: 12pt;
+    }
+
+    .catalog {
+        padding: 0;
+    }
+
+    .price-tables {
+        padding: 25px;
+    }
+
+    .products-section {
+        padding: 20px;
+    }
+
+    .index-nav,
+    .burger-button,
+    .index-footer {
+        display: none;
+    }
+
+    .index-header {
+        background: white;
+        color: black;
+        height: auto;
+        border: none;
+    }
+
+    .header-content {
+        display: block;
+        max-width: none;
+        padding: 0;
+    }
+
+    h1 {
+        color: black;
+        font-size: 20pt;
+        text-align: center;
+    }
+
+    main {
+        max-width: none;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+}

@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Каталог</title>
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../print.css" media="print">
 </head>
 
 <body>
@@ -37,29 +38,43 @@
 
         <div class="catalog-list">
 
-            <div class="catalog-card">
+            <button class="catalog-card category-button" 
+                    type="button"
+                    data-category="acoustic">
+
                 <img src="../images/AcousticGuitar.jpg"
                      alt="Акустическая гитара">
+                
+                <div class="category-info">
+                    <h3>Акустические гитары</h3>
+                    <p>от 25 000 ₽</p>
+                </div>
+            </button>
 
-                <h3>Акустические гитары</h3>
-                <p>от 25 000 ₽</p>
-            </div>
-
-            <div class="catalog-card">
+            <button class="catalog-card category-button" 
+                 type="button"
+                 data-category="electric">
+                
                 <img src="../images/ElectricGuitar.jpg"
                      alt="Электрогитара">
+                <div class="category-info">
+                    <h3>Электрогитары</h3>
+                    <p>от 35 000 ₽</p>
+                </div>
+            </button>
 
-                <h3>Электрогитары</h3>
-                <p>от 35 000 ₽</p>
-            </div>
+            <button class="catalog-card category-button" 
+                    type="button"
+                    data-category="keyboard">
 
-            <div class="catalog-card">
                 <img src="../images/KeyBoard.jpg"
                      alt="Синтезатор">
 
-                <h3>Клавишные</h3>
-                <p>от 30 000 ₽</p>
-            </div>
+                <div class="category-info">
+                    <h3>Клавишные</h3>
+                    <p>от 30 000 ₽</p>
+                </div>
+            </button>
         </div>
 
     </section>
@@ -131,6 +146,193 @@
 
     </section>
     </div>
+
+    <section class="products-section" id="products">
+
+        <h2>Каталог товаров</h2>
+
+        <div class="products-filters">
+
+            <div class="filter-group">
+                <label for="brand-filter">Производитель</label>
+                <select id="brand-filter">
+                    <option value="all">Все производители</option>
+                    <option value="Yamaha">Yamaha</option>
+                    <option value="Fender">Fender</option>
+                    <option value="Ibanez">Ibanez</option>
+                    <option value="Gibson">Gibson</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="type-filter">Тип инструмента</label>
+                <select id="type-filter">
+                    <option value="all">Все инструменты</option>
+                    <option value="acoustic">Акустические гитары</option>
+                    <option value="electric">Электрогитары</option>
+                    <option value="keyboard">Клавишные</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="price-filter">Цена</label>
+                <select id="price-filter">
+                    <option value="all">Любая цена</option>
+                    <option value="low">До 30 000 ₽</option>
+                    <option value="medium">30 000–100 000 ₽</option>
+                    <option value="high">Свыше 100 000 ₽</option>
+                </select>
+            </div>
+
+            <button type="button" id="reset-filters">
+                Сбросить фильтры
+            </button>
+
+        </div>
+
+        <div class="products-list">
+
+            <!-- Yamaha -->
+            <div class="product-card"
+                 data-brand="Yamaha"
+                 data-type="acoustic"
+                 data-price="18000">
+                <img src="../images/Yamaha_F310.jpg"
+                     alt="Yamaha F310">
+                <h3>Yamaha F310</h3>
+                <p>Акустическая гитара</p>
+                <p>18 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Yamaha"
+                 data-type="electric"
+                 data-price="42000">
+                <img src="../images/Yamaha_PACIFICA_112V.jpg"
+                     alt="Yamaha Pacifica 112V">
+                <h3>Yamaha Pacifica 112V</h3>
+                <p>Электрогитара</p>
+                <p>42 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Yamaha"
+                 data-type="keyboard"
+                 data-price="25000">
+                <img src="../images/Yamaha_PSR-E383.jpg"
+                     alt="Yamaha PSR-E383">
+                <h3>Yamaha PSR-E383</h3>
+                <p>Клавишные</p>
+                <p>25 000 ₽</p>
+            </div>
+
+            <!-- Fender -->
+            <div class="product-card"
+                 data-brand="Fender"
+                 data-type="acoustic"
+                 data-price="23000">
+                <img src="../images/Fender_CD-60S.jpg"
+                     alt="Fender CD-60S">
+                <h3>Fender CD-60S</h3>
+                <p>Акустическая гитара</p>
+                <p>23 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Fender"
+                 data-type="electric"
+                 data-price="95000">
+                <img src="../images/Fender_Player_II_Stratocaster.jpg"
+                     alt="Fender Player II Stratocaster">
+                <h3>Fender Player II Stratocaster</h3>
+                <p>Электрогитара</p>
+                <p>95 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Fender"
+                 data-type="electric"
+                 data-price="28000">
+                <img src="../images/Fender_Squier_Sonic_Stratocaster.jpg"
+                     alt="Squier Sonic Stratocaster">
+                <h3>Squier Sonic Stratocaster</h3>
+                <p>Электрогитара</p>
+                <p>28 000 ₽</p>
+            </div>
+
+            <!-- Ibanez -->
+            <div class="product-card"
+                 data-brand="Ibanez"
+                 data-type="acoustic"
+                 data-price="16000">
+                <img src="../images/Ibanez_V50NJP.jpg"
+                     alt="Ibanez V50NJP">
+                <h3>Ibanez V50NJP</h3>
+                <p>Акустическая гитара</p>
+                <p>16 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Ibanez"
+                 data-type="electric"
+                 data-price="35000">
+                <img src="../images/Ibanez_GRG121DX.jpg"
+                     alt="Ibanez GRG121DX">
+                <h3>Ibanez GRG121DX</h3>
+                <p>Электрогитара</p>
+                <p>35 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Ibanez"
+                 data-type="electric"
+                 data-price="110000">
+                <img src="../images/Ibanez_RG550.jpg"
+                     alt="Ibanez RG550">
+                <h3>Ibanez RG550</h3>
+                <p>Электрогитара</p>
+                <p>110 000 ₽</p>
+            </div>
+
+            <!-- Gibson -->
+            <div class="product-card"
+                 data-brand="Gibson"
+                 data-type="acoustic"
+                 data-price="320000">
+                <img src="../images/Gibson_J-45_Standard.jpg"
+                     alt="Gibson J-45 Standard">
+                <h3>Gibson J-45 Standard</h3>
+                <p>Акустическая гитара</p>
+                <p>320 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Gibson"
+                 data-type="electric"
+                 data-price="190000">
+                <img src="../images/Gibson_Les-Paul_Studio.jpg"
+                     alt="Gibson Les Paul Studio">
+                <h3>Gibson Les Paul Studio</h3>
+                <p>Электрогитара</p>
+                <p>190 000 ₽</p>
+            </div>
+
+            <div class="product-card"
+                 data-brand="Gibson"
+                 data-type="electric"
+                 data-price="210000">
+                <img src="../images/Gibson_SG_Standard.jpg"
+                     alt="Gibson SG Standard">
+                <h3>Gibson SG Standard</h3>
+                <p>Электрогитара</p>
+                <p>210 000 ₽</p>
+            </div>
+
+
+        </div>
+
+    </section>
+    
     <p class="price-note">
         Цены могут отличаться в зависимости от модели инструмента
         и сложности работы. Подробности уточняйте в магазине.

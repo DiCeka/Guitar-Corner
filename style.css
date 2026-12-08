@@ -470,6 +470,122 @@ footer {
     transform: scale(1.05);
 }
 
+/*================СОСТАВНЫЕ УМНЫХ ФИЛЬТРОВ===============*/
+
+    /*.category-button {*/
+    /*    font: inherit;*/
+    /*    padding: 0;*/
+    /*    cursor: pointer;*/
+    /*}*/
+    
+    .category-button {
+        position: relative;
+        overflow: hidden;
+        padding: 0;
+        cursor: pointer;
+    }
+    
+    .category-button img {
+        display: block;
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+    }
+    
+    .category-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(235, 235, 235, 0.8);
+        padding: 15px;
+        text-align: center;
+    }
+
+.products-section h2 {
+    margin-bottom: 25px;
+}
+
+.products-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.products-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 2px solid var(--border-color);
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    /*display: block;*/
+
+    transition: background-color 0.2s,
+                        transform 0.2s;
+}
+
+.product-card:hover {
+    background-color: rgb(220 220 220);
+    transform: scale(1.03);
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.product-card h3,
+.product-card p {
+    margin: 12px 20px;
+}
+
+/*============ФИЛЬТРЫ===========*/
+
+.products-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.filter-group select {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+#reset-filters {
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: #eee;
+    cursor: pointer;
+}
+
+#reset-filters:hover {
+    background: #ddd;
+}
+
+/*===========МЕДИАЗАПРОС================*/
+
 @media (max-width: 700px)
 {
     .burger-button {
@@ -588,6 +704,10 @@ footer {
 
     .contacts-info span {
         display: none;
+    }
+
+    .products-list {
+        grid-template-columns: 1fr;
     }
 }
 
